@@ -1,0 +1,14 @@
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Datos crudos y productos locales
+data/
+images/
+video/
+
+# Editor
+.vscode/
+.DS_Store

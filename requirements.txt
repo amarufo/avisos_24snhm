@@ -1,0 +1,11 @@
+-r requirements-app.txt
+
+# Pipeline local (descarga, análisis, video)
+geopandas>=1.0
+shapely>=2.0
+matplotlib>=3.9
+contextily>=1.6
+Pillow>=10.0
+imageio>=2.36
+imageio-ffmpeg>=0.5
+openpyxl>=3.1
